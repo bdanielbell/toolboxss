@@ -1,0 +1,227 @@
+@import 'vars.less';
+
+
+@font-face{
+  font-family: 'Kapra';
+  src: url('[__SITE_ROOT__]/include/fonts/kapra-regular.woff') format('woff'),
+    url('[__SITE_ROOT__]/include/fonts/kapra-regular-italic.woff') format('woff'),
+}
+
+@font-face{
+  font-family: 'Minion';
+  src: url('[__SITE_ROOT__]/include/fonts/minion-pro-regular.woff') format('woff');
+}
+
+
+@font-face {
+  font-family: 'FontH';
+  src: url('[__SITE_ROOT__]/include/fonts/RedHat.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'FontBody';
+  src: url('[__SITE_ROOT__]/include/fonts/RedHat.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'FontCTA';
+  src: url('[__SITE_ROOT__]/include/fonts/RedHat.woff2') format('woff2');   
+  font-display: swap;
+}
+
+[v-cloak] {
+  display:none;
+}
+ 
+.input-group-append{  
+  height: 29px !important;
+}
+
+body,html{
+  height: 100%;
+  font-family:'FontBody';
+  // font-family: @fontFamilyBody;
+  font-size: 16px;
+  font-weight: normal;
+  font-stretch: extra-condensed;
+  letter-spacing: 0.03em;
+  color:rgb(64, 64, 64);
+  line-height: 1.3;
+  overflow-x: hidden !important;
+  width: 100vw !important;
+  max-width: 100vw !important;
+}
+
+h1{
+  font-size: 36px;
+}
+
+h2{
+  font-size: 30px;
+}
+
+h3{
+  font-size: 24px;
+}
+
+h4{
+  font-size: 18px;
+}
+
+h5{
+  font-size: 14px;
+}
+
+h6{
+  font-size: 12px;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6{
+  font-family: 'FontH';
+  color: #000;
+  margin-bottom: 11.5px;
+  text-transform: uppercase;
+  font-weight: 500;
+  // text-align: center;
+  @media(max-width: 1080px){
+    font-size: 1.2rem;
+  }
+}
+
+.h-lower{
+  text-transform: none !important;
+}
+
+[v-cloak] {
+  display:none;
+}
+
+.desktop-only{
+  display: inline-block;
+  @media(max-width: 1079px){
+    display: none;
+  }
+}
+
+.mobile-only{
+  display:none;
+  @media(max-width: 1079px){
+    display: inline-block;
+  }
+}
+
+.page-container{
+  min-height: 40vh !important;
+}
+.adm-page-container{
+  min-height: 85vh !important;
+
+}
+.crown-anchor{
+  height: 12px;
+  margin-right: 4px;
+  margin-bottom: 5px;
+}
+
+.site-indicator{
+  position: fixed;
+  top: 0;
+  left: 48vw;
+  z-index: 999;
+  height: 20px;
+  width: auto;
+  padding: 1px 10px;
+  font-size: .8em;
+  
+  box-shadow:  0px 12px 22px -9px rgba(0, 0, 0, 0.76);
+  -webkit-box-shadow:  0px 12px 22px -9px rgba(0, 0, 0, 0.76);
+}
+.site-staging{
+  color: rgb(4, 71, 1);
+  background-color: #54ff45;
+  border: 1px solid rgb(47, 83, 47);
+}
+.site-local{
+  color: rgb(0, 0, 0);
+  background-color: #fbff00;
+  border: 1px solid rgb(0, 0, 0);
+}
+
+.btn{
+  text-transform: uppercase !important;
+  // padding-top: 10px !important;
+  letter-spacing: .05em !important;
+  font-family: 'FontCTA' !important;
+  border: 2px solid #fff !important;
+}
+
+
+.btn.btn-primary{
+  background-color: @colorBtnPrimary !important;
+  border-radius: none !important;
+  border-color: @colorBtnPrimary !important;
+}
+
+
+.change-link{
+  color: @colorRCBlue !important;
+  margin: 0 auto !important;
+  cursor: pointer;
+  &:hover{
+    text-decoration: underline !important;
+  }
+}
+
+.undernote{
+  font-size: .9em;
+  color: #777;
+  line-height: 16px !important;
+  letter-spacing: 0 !important;
+  margin-top: 6px;
+  display: block;
+}
+
+.sailing-img{
+  max-width: 20vw;
+  margin-left: auto !important;
+  margin-right: auto !important;
+
+  @media (max-width:1080px) {
+    max-width: 35vw;
+  }
+  @media (max-width:768px) {
+    max-width: 80vw;
+  }
+}
+
+.b-form-spinbutton .btn{
+  padding-top: 0 !important;
+}
+
+.admin-tabs .nav-link{ 
+  color: @colorRCBlue !important;
+  border: 1px solid #dee2e6 !important;
+  margin-right: 5px;
+  border-top-left-radius: 0 !important;
+  border-top-right-radius: 0!important;
+  
+}
+
+.admin-tabs .nav-link.active{
+  color: #fff !important;
+  background-color: @colorRCBlue;
+
+}
+.admin-tabs .nav-link.disabled{
+  color: rgb(73, 73, 73) !important;
+  background-color: #bdbdbd;
+
+}
+.admin-tabs .tab-pane{
+  border: 1px solid #dee2e6  !important;
+  border-top: none !important;
+  padding: 15px;
+}
+

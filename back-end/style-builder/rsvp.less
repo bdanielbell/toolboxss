@@ -1,0 +1,91 @@
+
+
+@font-face {
+  font-family: 'RedHat';
+  src: url('[__SITE_ROOT__]/include/fonts/RedHat.woff2') format('woff2');   
+  font-display: swap;
+}
+
+
+body{
+  font-family:'RedHat', sans-serif !important;
+}
+
+
+.fieldbox{
+  width: 60vw !important;
+  @media(max-width: 1080px){
+    width: 90vw !important;
+  }
+}
+
+.userfield{
+  margin: 20px 0;
+  @media(max-width: 1080px){
+    margin: 15px !important;
+  }
+}
+
+h5{
+  text-transform: none !important;
+  margin-bottom: 2px;
+  @media(max-width: 1080px){
+    font-size: 14px !important;
+  }
+}
+
+.fieldbox .form-control, .custom-radio{
+  display: inline-block;
+  max-width: 100%;
+  .custom-control-label{
+    padding-top: 2px !important;
+  }
+}
+
+
+.custom-control-label{
+  // padding-top: 3px;
+  margin-right: 13px;
+}
+
+.err-field{
+  border: 1px solid #ff0000 !important;
+}
+
+h1{
+  font-size: 36px;
+}
+
+h2{
+  font-size: 30px;
+}
+
+h3{
+  font-size: 24px;
+}
+
+h4{
+  font-size: 18px;
+}
+
+h5{
+  font-size: 16px;
+}
+
+h6{
+  font-size: 12px;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6{
+  font-family: @proximaSemi;
+  color: #1c1d52;
+  margin-top: 10px !important;
+  margin-bottom: 2px !important;
+  text-transform: none !important;
+  font-weight: 500;
+  // text-align: center;
+  @media(max-width: 1080px){
+    font-size: 1.2rem;
+  }
+}

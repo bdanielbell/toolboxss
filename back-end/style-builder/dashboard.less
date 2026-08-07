@@ -1,0 +1,111 @@
+@import 'vars.less';
+
+@font-face {
+  font-family: 'FontCTA';
+  src: url('[__SITE_ROOT__]/include/fonts/RedHat.woff2') format('woff2');   
+  font-display: swap;
+}
+
+.module-text{
+  font-family:'fontCTA', sans-serif !important;
+  color: #fff !important;
+  font-size: 4.2em;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+}
+
+
+.module{
+  text-align: center !important;
+  height: 100%;
+}
+
+.module .btn{
+  background: #235fd4 !important;
+  border: 1px solid #235fd4 !important;
+  box-shadow:  0px 0px 17px -4px rgba(0, 0, 0, 0.82);
+  -webkit-box-shadow:  0px 0px 17px -4px rgba(0, 0, 0, 0.82);
+  transition: .2s;
+  transition-timing-function: ease-in-out;
+  &:hover{
+    scale: 1.1;
+  }
+}
+
+.mod-module .btn{
+  // background: #235fd4 !important;
+  // border: 1px solid #235fd4 !important;
+  box-shadow:  0px 0px 17px -4px rgba(0, 0, 0, 0.82);
+  -webkit-box-shadow:  0px 0px 17px -4px rgba(0, 0, 0, 0.82);
+  transition: .2s;
+  transition-timing-function: ease-in-out;
+  &:hover{
+    scale: 1.1;
+  }
+}
+
+.mod-module{
+  padding-top: 0px;
+  max-width: 300px !important;
+}
+
+.mod-tool-text{
+  position: relative;
+  top: 30%;
+  font-family:'fontCTA', sans-serif !important;
+  font-size: 1.6em;
+  font-weight: 400;
+  color: #fff !important;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.4);
+  line-height: .9em;
+}
+
+.mod-module .card-img{
+  max-width: 300px !important;
+  max-height: 300px !important;
+}
+
+.tool-title{
+  font-family:'fontCTA', sans-serif !important;
+}
+
+.dash-btn{
+  position: relative;
+  bottom: 40px !important;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+.new-flag{
+  position: absolute !important;
+  z-index: 9999 !important;
+  left: 70px;
+  top: 20px;
+  @media(max-width: 1080px){
+    left: 35px;
+  }
+  @media(max-width: 810px){
+    left: 65px;
+  }
+}
+
+.new-flag::after{
+  content: 'NEW';
+  
+  top:10px;
+  left:70px;
+  position: absolute !important;
+  z-index: 99999;
+  color: #fff !important;
+  font-size: 24px;
+  // transform: rotate(-45deg);
+}
+
+.mail-link{
+  color: @colorRCBlue !important;
+  &:hover{
+    color: darken(@colorRCBlue, 20%);
+    text-decoration: underline !important;
+    text-underline-offset: 5px !important;
+  }
+}

@@ -1,0 +1,19 @@
+Options -Indexes
+AddType text/css .less
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} !.png$ [NC]
+RewriteCond %{REQUEST_URI} !.html$ [NC]
+RewriteCond %{REQUEST_URI} !.php$ [NC]
+RewriteCond %{REQUEST_URI} !.css$ [NC]
+RewriteCond %{REQUEST_URI} !.jpg$ [NC]
+RewriteCond %{QUERY_STRING} !^page
+RewriteRule ^(.*)$ index.php?page=$1 [L,QSA]
+
+<IfModule php7_module>
+  php_value upload_max_filesize 150M
+  php_value post_max_size 512M
+  php_value max_input_time 900
+  php_value max_execution_time 900
+</IfModule>

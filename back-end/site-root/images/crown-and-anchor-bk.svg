@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g>
+        <g>
+            <path d="M25.1,0C27.4,2.3 29.9,4.8 32.1,7.2L29.6,10.8L29.6,10.9L36.3,14.2L40.8,10.7L38.1,7.2C41,5 43.5,2.9 46.1,1L44.8,15.7L5.2,15.7L3.9,1C6.6,2.9 9.2,5.1 11.9,7.2L11.9,7.4L9.2,10.9L13.7,14.4L20.4,11.1L20.4,11L17.9,7.3C20.1,4.8 22.6,2.3 25.1,0C25,0 25.1,0 25.1,0Z" style="fill-rule:nonzero;"/>
+            <path d="M44.6,18.5L44.2,23.4L29.5,23.4L29.5,40.5L36.7,40.5C38.3,40.5 40,38.7 39.6,37.6C39.2,35.9 37.8,34.9 36.4,33.8C36.6,33.8 41.7,29.9 43.9,28.2C43.8,29.2 42.2,43.1 42.1,43.2L25.2,50L25,50L8.2,43.2C8.2,43 6.5,29.1 6.4,28.2C8.7,29.9 13.7,33.8 13.9,33.8C12.6,34.6 11.2,35.7 10.7,37.6C10.3,38.8 12,40.5 13.6,40.5L20.8,40.5L20.8,23.4L6.1,23.4L5.9,18.5L44.6,18.5Z" style="fill-rule:nonzero;"/>
+        </g>
+    </g>
+</svg>
