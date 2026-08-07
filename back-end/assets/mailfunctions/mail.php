@@ -55,7 +55,7 @@ function sendEmail($subject='',$txt='',$html='',$to_array=array(),$tag_array=arr
 	$batch_size = 500; // Library max is 1000, lets keep it well under that.  Maybe 500 for production
 	if(count($to_array) < $batch_size){
 		dosendEmail($subject,$txt,$html,$to_array,$tag_array,$tracking,$force_multiple,$attachment);
-	} else {
+	} else { 
 		$batch_array = array();
 		foreach($to_array as $to_email){
 			array_push($batch_array, $to_email);
